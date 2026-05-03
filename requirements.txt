@@ -1,0 +1,2 @@
+# Aucune dépendance externe obligatoire pour la version mini.
+# Ajoute ici Flask, rclpy ou gpiozero si tu connectes un vrai robot.
