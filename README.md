@@ -26,7 +26,6 @@ walle-mini-project/
 │   └── project_description.md
 ├── requirements.txt
 ├── .gitignore
-├── LICENSE
 └── .github/workflows/python-check.yml
 ```
 
